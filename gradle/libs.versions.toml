@@ -2,7 +2,7 @@
 asciidoctor = "5.2.0"
 assertj = "3.27.7"
 google-api-client = "2.9.3"
-google-auth = "1.58.0"
+google-auth = "1.59.0"
 google-oauth-client = "1.39.0"
 google-sheets = "v4-rev20261202-2.9.3"
 h2 = "2.5.252"
